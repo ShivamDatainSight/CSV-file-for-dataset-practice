@@ -1,14 +1,11 @@
-# Excel Resources
-
-This repository contains Excel learning resources, including formulas, functions, templates, and practice files.
-
-## Contents
-
-* 📊 Excel Practice Files
-* 📘 Excel Formulas PDF
-* 📈 Sample Excel Worksheets
-* 📂 Learning Resources
-
-These files are useful for beginners as well as intermediate Excel users to improve their spreadsheet and data analysis skills.
-
-Feel free to explore, download, and use the resources for learning and practice.
+📁 Included Files
+🏢 Agent Performance Data
+Tracks real estate agent performance metrics like deals, ratings, and commissions.
+👥 Clients (Buyers & Sellers) Data
+Contains information about property buyers and sellers.
+📞 Leads Data
+Includes generated leads, conversions, and status tracking.
+📈 Market Trends Data
+Shows property price trends and market behavior.
+🏠 Open Houses Data
+Details of property visits and open house events.
