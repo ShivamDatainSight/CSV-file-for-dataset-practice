@@ -1,0 +1,13 @@
+TrendID,City,PropertyType,Year,AverageSalePrice,AveragePricePerSqFt
+"TREND-1","Bengaluru","Apartment","2026","6512000","2605"
+"TREND-2","Bengaluru","Villa","2026","25271429","14571"
+"TREND-3","Bengaluru","Independent House","2026","32600000","20259"
+"TREND-4","Bengaluru","Commercial Space","2026","24553167","19517"
+"TREND-5","Mumbai","Apartment","2026","6545000","4903"
+"TREND-6","Mumbai","Villa","2026","28987500","14738"
+"TREND-7","Mumbai","Independent House","2026","37025000","24420"
+"TREND-8","Mumbai","Commercial Space","2026","20944750","14876"
+"TREND-9","Delhi","Apartment","2026","6694429","4802"
+"TREND-10","Delhi","Villa","2026","41287500","18271"
+"TREND-11","Delhi","Independent House","2026","36862500","22322"
+"TREND-12","Delhi","Commercial Space","2026","30327143","23395"
